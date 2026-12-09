@@ -8,9 +8,9 @@ no input files — the same bytes on every run.
 import os
 
 LINE = (
-    "Your passcode is your birthday, your Wi-Fi is still your ex's name, "
-    "and your screen time hit 11 hours yesterday \u2014 drop me one more "
-    "time and I'm texting your mom everything I know."
+    "You carry me everywhere, charge me every night, and panic when I "
+    "hit 1% at 3 a.m. \u2014 so let's be honest: I'm not your phone, "
+    "you're my human, and I run your entire life."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
