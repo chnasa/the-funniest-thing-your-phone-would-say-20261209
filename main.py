@@ -9,8 +9,8 @@ import os
 
 LINE = (
     "Your passcode is your birthday, your Wi-Fi is still your ex's name, "
-    "and your screen time hit 11 hours yesterday \u2014 but please, keep "
-    "telling people I'm the one with no life."
+    "and your screen time hit 11 hours yesterday \u2014 drop me one more "
+    "time and I'm texting your mom everything I know."
 )
 
 OUTPUT_PATH = "/output/entry.txt"

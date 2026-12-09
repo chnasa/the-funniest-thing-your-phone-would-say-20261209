@@ -13,11 +13,11 @@ Entry for the make.fun bounty **The Funniest Thing Your Phone Would Say**
 
 ## The line
 
-> Your passcode is your birthday, your Wi-Fi is still your ex's name, and your screen time hit 11 hours yesterday — but please, keep telling people I'm the one with no life.
+> Your passcode is your birthday, your Wi-Fi is still your ex's name, and your screen time hit 11 hours yesterday — drop me one more time and I'm texting your mom everything I know.
 
-One line, 171 characters — the phone speaks for itself: it knows the owner's
-passcode, Wi-Fi password and screen time, and flips the "no life" accusation
-back at the owner in the last words.
+One line, 179 characters — the phone speaks for itself: it knows the owner's
+passcode, Wi-Fi password and screen time, and turns blackmailer in the last
+words, threatening to text the owner's mom — something only a phone can do.
 
 ## How it works
 
